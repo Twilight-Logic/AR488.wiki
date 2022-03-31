@@ -15,7 +15,8 @@ https://ar488.readthedocs.io/_/downloads/en/latest/pdf/
 Download Epub:
 https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 
-Supported MCU boards:
+
+<h3>Supported MCU boards:</h3>
 - Arduino Uno
 - Arduino Nano
 - Arduino Micro (hardware design courtesy of Artag: https://oshpark.com/profiles/artag)
@@ -24,4 +25,13 @@ Supported MCU boards:
 - ESP8266 (as a WiFi add-on to non-WiFi MCU boards)
 - ESP32 (contributed by douradda, see https://github.com/douardda/AR488)
 
-Perpheral chips:
+
+<h3>Wireless Technologies</h3>
+- BlueTooth
+- WiFi
+
+<h3>Perpheral chips:</h3>
+- SN7516x GPIB Bus Transceiver
+- MCP23S17
+- MCP23107 (experimental)
+
