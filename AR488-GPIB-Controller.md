@@ -26,6 +26,13 @@ https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 - ESP8266 (as a WiFi add-on to non-WiFi MCU boards)
 - ESP32 (contributed by douradda, see https://github.com/douardda/AR488)
 
+To be added:
+
+- Logic Green LGT8F328P
+- MightyCore ATMega644
+- MightyCore ATMega1284
+- Pololu A-Star 328PB
+
 
 <h3>Wireless Technologies</h3>
 
