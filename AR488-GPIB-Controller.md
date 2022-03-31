@@ -17,6 +17,7 @@ https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 
 
 <h3>Supported MCU boards:</h3>
+
 - Arduino Uno
 - Arduino Nano
 - Arduino Micro (hardware design courtesy of Artag: https://oshpark.com/profiles/artag)
