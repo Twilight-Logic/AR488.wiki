@@ -1,4 +1,4 @@
-Welcome to the AR488 wiki!
+Welcome to the AR488 GPIB Controller WiKi!
 
 
 Documentation can be found here:
