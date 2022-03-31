@@ -28,10 +28,12 @@ https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 
 
 <h3>Wireless Technologies</h3>
+
 - BlueTooth
 - WiFi
 
 <h3>Perpheral chips:</h3>
+
 - SN7516x GPIB Bus Transceiver
 - MCP23S17
 - MCP23107 (experimental)
