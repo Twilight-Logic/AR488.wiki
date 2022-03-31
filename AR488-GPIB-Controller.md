@@ -20,7 +20,7 @@ https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 
 - Arduino Uno
 - Arduino Nano
-- Arduino Micro (hardware design courtesy of Artag: https://oshpark.com/profiles/artag)
+- Arduino Micro (circuit board designs by Artag: https://oshpark.com/profiles/artag)
 - Arduino Leonardo
 - Arduino Mega 2560
 - ESP8266 (as a WiFi add-on to non-WiFi MCU boards)
