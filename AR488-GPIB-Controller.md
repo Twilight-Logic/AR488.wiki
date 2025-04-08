@@ -24,14 +24,16 @@ https://ar488.readthedocs.io/_/downloads/en/latest/epub/
 - Arduino Leonardo
 - Arduino Mega 2560
 - ESP8266 (as a WiFi add-on to non-WiFi MCU boards)
-- ESP32 (contributed by douradda, see https://github.com/douardda/AR488)
-
-To be added:
-
 - Logic Green LGT8F328P
 - MightyCore ATMega644
 - MightyCore ATMega1284
+- Raspberry Pi Pico
+
+To be added:
 - Pololu A-Star 328PB
+
+FDor ESP32 support have a look at the ESP-488 project by David Douard
+See https://github.com/douardda/AR488)
 
 
 <h3>Wireless Technologies</h3>
@@ -43,5 +45,5 @@ To be added:
 
 - SN7516x GPIB Bus Transceiver
 - MCP23S17
-- MCP23107 (experimental)
+
 
