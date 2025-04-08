@@ -6,9 +6,6 @@ Welcome to the AR488 GPIB Controller WiKi!
 The AR488 Manual can be found here:
 https://twilight-logic.github.io/AR488/index.html
 
-Or alternatively here:
-https://ar488.readthedocs.io/en/latest/
-
 Download PDF:
 https://ar488.readthedocs.io/_/downloads/en/latest/pdf/
 
