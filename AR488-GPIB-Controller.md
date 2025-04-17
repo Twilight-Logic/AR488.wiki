@@ -9,7 +9,7 @@ https://twilight-logic.github.io/AR488/
 Or downloaded here:
 https://github.com/Twilight-Logic/AR488/blob/master/AR488-manual.pdf
 
-<h3>Supported MCU boards:</h3>
+<h3>Supported MCU boards</h3>
 
 - Arduino Uno
 - Arduino Nano
@@ -34,7 +34,7 @@ See https://github.com/douardda/AR488)
 - BlueTooth
 - WiFi
 
-<h3>Perpheral chips:</h3>
+<h3>Perpheral chips</h3>
 
 - SN7516x GPIB Bus Transceiver
 - MCP23S17
